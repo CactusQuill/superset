@@ -38350,6 +38350,11 @@
             "application/json": {
               "schema": {
                 "properties": {
+                  "base_generation": {
+                    "format": "uuid",
+                    "nullable": true,
+                    "type": "string"
+                  },
                   "configuration": {
                     "type": "object"
                   },
@@ -38378,6 +38383,11 @@
                   "properties": {
                     "result": {
                       "properties": {
+                        "base_generation": {
+                          "format": "uuid",
+                          "nullable": true,
+                          "type": "string"
+                        },
                         "expires_on": {
                           "format": "date-time",
                           "type": "string"
@@ -38507,6 +38517,11 @@
             "application/json": {
               "schema": {
                 "properties": {
+                  "base_generation": {
+                    "format": "uuid",
+                    "nullable": true,
+                    "type": "string"
+                  },
                   "configuration": {
                     "type": "object"
                   },
@@ -38992,6 +39007,25 @@
         ],
         "responses": {
           "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "properties": {
+                    "result": {
+                      "properties": {
+                        "credential_generation": {
+                          "format": "uuid",
+                          "nullable": true,
+                          "type": "string"
+                        }
+                      },
+                      "type": "object"
+                    }
+                  },
+                  "type": "object"
+                }
+              }
+            },
             "description": "A semantic layer"
           },
           "401": {
@@ -39033,6 +39067,11 @@
             "application/json": {
               "schema": {
                 "properties": {
+                  "base_generation": {
+                    "format": "uuid",
+                    "nullable": true,
+                    "type": "string"
+                  },
                   "cache_timeout": {
                     "type": "integer"
                   },
