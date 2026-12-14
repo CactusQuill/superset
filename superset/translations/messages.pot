@@ -2754,6 +2754,9 @@ msgstr ""
 msgid "Authorization needed"
 msgstr ""
 
+msgid "Authorization was not completed"
+msgstr ""
+
 msgid "Auto"
 msgstr ""
 
@@ -4475,6 +4478,9 @@ msgstr ""
 msgid "Configuration draft is unavailable. Reopen the dialog and try again."
 msgstr ""
 
+msgid "Configuration is unavailable"
+msgstr ""
+
 #, python-format
 msgid "Configure %s"
 msgstr ""
@@ -4911,6 +4917,9 @@ msgid "Create a new chart"
 msgstr ""
 
 msgid "Create a new tag and assign it to existing entities like charts or dashboards"
+msgstr ""
+
+msgid "Create a private draft before authorizing"
 msgstr ""
 
 msgid "Create and explore dataset"
@@ -8841,6 +8850,9 @@ msgid "Invalid JSON metadata"
 msgstr ""
 
 msgid "Invalid JSON metadata. Please resolve syntax errors in Advanced settings to use the GUI."
+msgstr ""
+
+msgid "Invalid OAuth2 tab ID"
 msgstr ""
 
 #, python-format
@@ -15030,6 +15042,9 @@ msgstr ""
 msgid "Stacked Style"
 msgstr ""
 
+msgid "Standard OAuth requires an extension-owned provider."
+msgstr ""
+
 msgid "Standard time series"
 msgstr ""
 
@@ -18141,6 +18156,9 @@ msgstr ""
 msgid "Unable to clear metadata cache"
 msgstr ""
 
+msgid "Unable to complete authorization; start again"
+msgstr ""
+
 #, python-format
 msgid "Unable to connect to catalog named \"%(catalog_name)s\"."
 msgstr ""
@@ -18241,6 +18259,12 @@ msgid "Unable to retrieve dashboard colors"
 msgstr ""
 
 msgid "Unable to stage this connection. Reopen the dialog and try again."
+msgstr ""
+
+msgid "Unable to start authorization"
+msgstr ""
+
+msgid "Unable to start the connection"
 msgstr ""
 
 msgid "Unable to sync permissions for this database connection."
