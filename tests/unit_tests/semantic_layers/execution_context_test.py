@@ -68,7 +68,7 @@ def test_connection_credentials_cache_keys(
     execution_view: SemanticView,
     mocker: MockerFixture,
 ) -> None:
-    """Dimension values and chart results include the requesting user's partition."""
+    """Connection-mode chart keys preserve master's configurable user partition."""
     cache: MagicMock = mocker.patch("superset.datasource.api.cache_manager").data_cache
     cache.get.return_value = ["cached"]
     keys: list[str] = []
@@ -103,8 +103,8 @@ def test_connection_credentials_cache_keys(
         "col_values:ef5f1012d43907f9aeed4b06bc9f847dfe2d6bf2117d7ecaf806d1a484df5bff",
         # Compatibility v3 includes the caller, changed_on and grain intent.
         "compatible:v3:d40e72eef7036043348f39477a6e682f12df7a7fb7680ef04282a65c869a47af",
-        # Includes the grain-selection marker and caller; credentials remain excluded.
-        "bc738ed6a72b2e1255872b9194b6b1cf951375ffad9c3bd6a0129d9afab5dd31",
+        # Includes the grain-selection marker; credentials remain excluded.
+        "170b3fdb3bc39bc10fc15de3c12ce8c02a28455b4c597fd140d46e1f780d182d",
     ]
 
 
